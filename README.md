@@ -32,7 +32,7 @@ in its `audit.log`.
 **[Download Simply RevEng setup for Windows (64-bit)](https://github.com/Ramesh-Mokkapati/SimplyRevEng-Releases/releases/latest/download/SimplyRevEng-setup-x64.exe)**, or the
 [portable zip](https://github.com/Ramesh-Mokkapati/SimplyRevEng-Releases/releases/latest/download/SimplyRevEng-win64.zip).
 
-Latest version: **not released yet**. No account is needed to download.
+Latest version: **0.2.0**. No account is needed to download.
 [All versions and release notes](https://github.com/Ramesh-Mokkapati/SimplyRevEng-Releases/releases).
 
 **Needs:** Windows 10 or 11, 64-bit; about 3 GB of disk space for the program and its tools, and more for the AI
